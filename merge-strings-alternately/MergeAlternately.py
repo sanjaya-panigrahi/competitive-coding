@@ -1,0 +1,16 @@
+class Solution:
+    def mergeAlternately(self, word1: str, word2: str) -> str:
+        result =[]
+        n = max(len(word1), len(word2))
+        for i in range(n):
+            if i < len(word1):
+                result.append(word1[i])
+            if i < len(word2):
+                result.append(word2[i])
+        return ''.join(result)
+    
+if __name__ == "__main__":
+    s = Solution()
+    print(s.mergeAlternately("abc", "pqr"))
+    print(s.mergeAlternately("ab", "pqrfg"))
+        
